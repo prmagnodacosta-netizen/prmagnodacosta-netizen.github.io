@@ -1,13 +1,16 @@
 [
   {
     "relation": [
-      "delegate_permission/common.handle_all_urls"
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
     ],
     "target": {
       "namespace": "android_app",
       "package_name": "br.com.compovymusic.play",
       "sha256_cert_fingerprints": [
-        "B9:C5:2C:B0:39:98:35:FA:87:DE:54:CE:33:C6:73:6B:F7:02:E3:9D:5C:D1:CA:EA:6D:7C:57:9B:E0:BA:A6:F8"
+        "B9:C5:2C:B0:39:98:35:FA:87:DE:54:CE:33:C6:73:6B:F7:02:E3:9D:5C:D1:CA:EA:6D:7C:57:9B:E0:BA:A6:F8",
+        "5E:68:18:84:68:C7:8C:BE:30:2D:B2:80:13:60:C5:4D:11:23:9F:D7:69:9B:F8:77:49:F3:94:BE:3C:90:EB:C7",
+        "3A:FA:73:86:5B:90:1B:D9:4C:00:E6:9D:33:F3:29:EE:37:72:AB:CF:CF:CD:C2:E1:ED:53:7A:97:F6:BF:24:E9"
       ]
     }
   }
